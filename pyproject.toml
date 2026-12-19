@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antt-lemma-search"
+version = "0.1.0"
+description = "AnTT Lemma Search — search AnTT & Mathlib theorems by name and type (Hoogle for Anthropic Rattle's proof assistant)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = ["antt", "rattle", "anthropic", "proof-assistant", "theorem-search",
+            "lemma-search", "hoogle", "loogle", "mathlib", "formal-verification",
+            "dependent-types", "cubical-type-theory"]
+classifiers = ["Topic :: Scientific/Engineering :: Mathematics",
+               "Topic :: Software Development :: Libraries"]
+
+[project.scripts]
+antt-lemma-search = "antt_lemma_search.cli:main"
+
+[tool.setuptools]
+packages = ["antt_lemma_search"]
