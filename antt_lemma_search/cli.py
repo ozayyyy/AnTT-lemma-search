@@ -334,7 +334,7 @@ def search(index: dict, query: str, limit: int = 20) -> list[dict]:
 def render_html(index: dict) -> str:
     data = json.dumps(index["declarations"], ensure_ascii=False).replace("</", "<\\/")
     return """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
-<title>AnTT Lemma Search — search AnTT &amp; Mathlib theorems by name and type</title>
+<title>AnTT Lemma Search: search AnTT &amp; Mathlib theorems by name and type</title>
 <meta name="description" content="Hoogle-style lemma and theorem search for AnTT, the proof assistant of Anthropic's Rattle: search by name, type pattern, or conclusion.">
 <style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2em auto;padding:0 1em}
 input{width:100%;font-size:1.2em;padding:.5em}code{background:#f4f4f4;padding:.1em .3em}
@@ -361,7 +361,7 @@ out.innerHTML=hits.map(([s,d])=>`<div class="hit"><b>${esc(d.qualified)}</b> <sp
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(
         prog="antt-lemma-search",
-        description="AnTT Lemma Search — search AnTT & Mathlib theorems by name "
+        description="AnTT Lemma Search: search AnTT & Mathlib theorems by name "
                     "and type (Hoogle for Anthropic Rattle's proof assistant).")
     sub = ap.add_subparsers(dest="cmd", required=True)
 

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "antt-lemma-search"
 version = "0.1.0"
-description = "AnTT Lemma Search — search AnTT & Mathlib theorems by name and type (Hoogle for Anthropic Rattle's proof assistant)"
+description = "AnTT Lemma Search: search AnTT & Mathlib theorems by name and type (Hoogle for Anthropic Rattle's proof assistant)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
